@@ -2,3 +2,4 @@ hello Git!!!
 hello Git!!!
 --master
 --hot-fix
+--github
